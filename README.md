@@ -1,4 +1,4 @@
-<h1 align="left">Hey 👋 Que hay de nuevo (Viejo/a) ?</h1>
+<h1 align="left">Hey 👋 ?</h1>
 
 ###
 
